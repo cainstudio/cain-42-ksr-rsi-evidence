@@ -1,0 +1,24 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  "ksr34-open-ended-rsi-2026-12-03",
+  "ksr28-persistent-governed-memory-rsi-2026-12-02",
+  "ksr26-model-invented-miners-2026-12-02",
+  "ksr25-latent-subgoal-rsi-2026-12-02",
+  "ksr25l-long-horizon-memory-rsi-2026-12-02",
+  "ksr25m-memory-retention-rsi-2026-12-02",
+  "ksr24-unbounded-synthesis-rsi-2026-12-02",
+  "ksr23-trinity-verified-rsi-2026-12-02",
+  "ksr22-ultimate-rsi-evolution-2026-12-02",
+  "ksr21-supreme-meta-improver-2026-12-02",
+  "ksr20-governed-rsi-2026-12-02",
+  "ksr18-external-task-bank-2026-12-02",
+  "ksr17-meta-ast-rsi-2026-12-02",
+  "ksr16-freeform-ast-rsi-2026-12-02",
+  "ksr15-unified-frontier-rsi-2026-12-02",
+  "ksr14-scale100-bounded-rsi-2026-12-02",
+  "ksr13-true-bounded-rsi-2026-12-01",
+  "ksr12-recursive-discovery-compounding-2026-12-01"
+ ]
+}
