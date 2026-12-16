@@ -1,0 +1,4 @@
+list,listed_file,listed_sha256,finding,public_copy_repository,public_copy_path,in_private_archive
+bundles/ksr26-model-invented-miners-2026-12-02/MANIFEST.json,KSR26_MINER_G1.py,e3b91301da1535bc46e02a74f5c5ea9268f8a8dafc1ab3bf7bb14b48ecd2dfe1,public copy in another repository,cain-42-ksr26,KSR26_MINER_G1.py,no
+bundles/ksr26-model-invented-miners-2026-12-02/MANIFEST.json,KSR26_MINER_G2.py,8be3f056aac9e5178a9f92f5f77bfa4a8b895e42cdd4db8b05781ce1783e8a3d,public copy in another repository,cain-42-ksr26,KSR26_MINER_G2.py,no
+bundles/ksr26-model-invented-miners-2026-12-02/MANIFEST.json,KSR26_MINER_G3.py,f16d4c8b614e79bfb06afe01bea83b258834ba9e1f285c1cb9d2cf1324d6b0cb,public copy in another repository,cain-42-ksr26,KSR26_MINER_G3.py,no
